@@ -3,7 +3,7 @@ layout: page
 permalink: /publications/
 title: publications
 description: my publications to date.
-years: [2021, 2022]
+years: [2026, 2025, 2024, 2021]
 nav: true
 ---
 <!-- _pages/publications.md -->
