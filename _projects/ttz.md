@@ -30,7 +30,7 @@ production of the Higgs boson with a top quark pair $$(pp \to t\bar{t}H)$$. Ther
 previous calculations of these processes at NLO QCD precision, where the electroweak bosons 
 have been treated in the narrow-width approximation. The goal of this project was to study 
 the influence on key observables of a more complete description of the $$ pp \to t\bar{t}Z $$ 
-process. We have implementesd the $$ pp \to t\bar{t}\ell^+\ell^- $$ process, which includes 
+process. We have implemented the $$ pp \to t\bar{t}\ell^+\ell^- $$ process, which includes 
 both $$Z$$ boson and photon induced contributions. Thus, our calculation includes fully off-shell 
 description of the $$Z$$ boson, which can be compared to the studies of the $$ pp \to t\bar{t}Z $$ 
 process that use the narrow-width approximation by imposing appropriate cuts on the invariant mass 
