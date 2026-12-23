@@ -22,7 +22,7 @@ Born and raised in Guadalajara, Mexico, I emigrated to Germany at 18 to pursue a
 After completing the *Ausländerstudienkolleg* at the HTWG in Konstanz, I was awarded a BSc and MSc by the University 
 of Tübingen. There, I completed my PhD in the [group of Prof. B. Jäger](https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/physik/institute/institut-fuer-theoretische-physik/arbeitsgruppen/ag-jaeger/). 
 
-The topic of my [dissertation](https://publikationen.uni-tuebingen.de/xmlui/handle/10900/161542) was the calculation 
+The topic of my [dissertation](https://doi.org/10.15496/publikation-102874) was the calculation 
 of QCD corrections at NLO to vector-boson scattering with three jets 
 at the LHC, matched to a Parton Shower.
 

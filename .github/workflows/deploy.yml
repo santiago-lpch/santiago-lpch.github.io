@@ -64,12 +64,15 @@ jobs:
       - name: Unpack site
         run: mkdir _site && tar -xf artifact.tar -C _site
 
+      # The thesis DOI points to the Tübingen repository, which is
+      # currently restricted (Dec 2026); drop --ignore-urls once it is back.
       - name: Check links
         run: >
           bundle exec htmlproofer _site
           --no-enforce-https
           --allow-missing-href
           --ignore-status-codes 429,999
+          --ignore-urls "/doi\.org\/10\.15496/"
 
   deploy:
     needs: build
