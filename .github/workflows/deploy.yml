@@ -43,6 +43,34 @@ jobs:
         with:
           path: _site
 
+  # Checks internal and external links in the built site. Runs alongside
+  # the deployment and does not block it: a red X here means "fix a link",
+  # not "the site is down".
+  check-links:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: .ruby-version
+          bundler-cache: true
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+
+      - name: Unpack site
+        run: mkdir _site && tar -xf artifact.tar -C _site
+
+      - name: Check links
+        run: >
+          bundle exec htmlproofer _site
+          --no-enforce-https
+          --allow-missing-href
+          --ignore-status-codes 429,999
+
   deploy:
     needs: build
     runs-on: ubuntu-latest

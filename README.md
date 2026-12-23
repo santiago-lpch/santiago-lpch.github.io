@@ -20,6 +20,14 @@ the site and publishes it via GitHub Pages (Settings → Pages → Source:
 "GitHub Actions"). The custom domain is configured in those settings;
 the `CNAME` file is kept only as a record.
 
+The same workflow runs [html-proofer](https://github.com/gjtorikian/html-proofer)
+on the built site. A failed `check-links` job does not block deployment; it
+means a link needs fixing. Run it locally with:
+
+```sh
+bundle exec jekyll build && bundle exec htmlproofer _site --no-enforce-https --allow-missing-href
+```
+
 ## Where things live
 
 | What | Where |
