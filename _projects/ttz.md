@@ -10,7 +10,7 @@ category: work
 <div class="container-fluid">
   <div class="row justify-content-center">
     <div class="test-center">
-        {% include figure.html path="assets/img/gg2.jpg" title="LO diagram" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/gg2.png" title="LO diagram" alt="Leading-order Feynman diagram" class="img-fluid rounded z-depth-1" %}
     </div>
   </div>
 </div>
